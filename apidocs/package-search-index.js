@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"uk.ac.rhul.clusteringpackage.api"},{"l":"uk.ac.rhul.clusteringpackage.coreplugins"},{"l":"uk.ac.rhul.clusteringpackage.kernel"}];updateSearchResults();
